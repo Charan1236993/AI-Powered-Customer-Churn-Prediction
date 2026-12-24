@@ -66,7 +66,6 @@ logs/
 rbac_live_check.py
 
 # Review-required documents and third-party branding asset (excluded from public repo)
-01_BRD/Customer_Churn_Prediction_BRD_V1.1.docx
 02_FRD/Customer_Churn_Prediction_FRD_V1.2.docx
 03_Technical_Design/Customer_Churn_Prediction_TDD_V1.4.docx
 05_Project_Source_Code/frontend_react/public/mouritech-logo.png
