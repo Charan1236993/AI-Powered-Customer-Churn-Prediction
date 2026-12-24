@@ -1,0 +1,79 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches and packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Testing and coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js and Vite build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# SQLite databases and backups
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.bak
+*.dump
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+
+# Temporary staged upload files
+05_Project_Source_Code/data/_staging/*
+!05_Project_Source_Code/data/_staging/.gitkeep
+
+# Local ML binary artifacts and downloaded dataset
+05_Project_Source_Code/saved_models/*.joblib
+05_Project_Source_Code/data/Telco-Customer-Churn.csv
+
+# Ad-hoc root verification script
+rbac_live_check.py
+
+# Review-required documents and third-party branding asset (excluded from public repo)
+01_BRD/Customer_Churn_Prediction_BRD_V1.1.docx
+02_FRD/Customer_Churn_Prediction_FRD_V1.2.docx
+03_Technical_Design/Customer_Churn_Prediction_TDD_V1.4.docx
+05_Project_Source_Code/frontend_react/public/mouritech-logo.png
+
+# Local IDE and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
