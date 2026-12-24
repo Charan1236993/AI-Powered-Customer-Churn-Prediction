@@ -77,3 +77,6 @@ rbac_live_check.py
 .idea/
 .DS_Store
 Thumbs.db
+
+# Testing folder (excluded from public GitHub repository)
+04_Testing/
